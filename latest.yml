@@ -1,0 +1,8 @@
+version: 1.1.1
+files:
+  - url: VNT-Instalar-Windows.exe
+    sha512: ZSZebzVrryv2lL+aioK9MUpObQxQyKMKdkk761+rrhE3q14vSlsQ8BEcSGvhIrEGGM9UIM/S+2js7T+KMTGgUQ==
+    size: 116462497
+path: VNT-Instalar-Windows.exe
+sha512: ZSZebzVrryv2lL+aioK9MUpObQxQyKMKdkk761+rrhE3q14vSlsQ8BEcSGvhIrEGGM9UIM/S+2js7T+KMTGgUQ==
+releaseDate: '2026-12-04T17:40:49.543Z'
