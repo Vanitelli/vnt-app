@@ -1,8 +1,8 @@
-version: 1.1.1
+version: 0.1.0
 files:
   - url: VNT-Instalar-Windows.exe
-    sha512: ZSZebzVrryv2lL+aioK9MUpObQxQyKMKdkk761+rrhE3q14vSlsQ8BEcSGvhIrEGGM9UIM/S+2js7T+KMTGgUQ==
-    size: 116462497
+    sha512: kQXqU7Jlnw/NvGj7Pzi0HBnVW+/C9VzKvimHClgUknLIkwcciGXzvC1s/pnT/bEM2uC555Z0aTv/dorYcI39lw==
+    size: 116450994
 path: VNT-Instalar-Windows.exe
-sha512: ZSZebzVrryv2lL+aioK9MUpObQxQyKMKdkk761+rrhE3q14vSlsQ8BEcSGvhIrEGGM9UIM/S+2js7T+KMTGgUQ==
-releaseDate: '2026-12-04T17:40:49.543Z'
+sha512: kQXqU7Jlnw/NvGj7Pzi0HBnVW+/C9VzKvimHClgUknLIkwcciGXzvC1s/pnT/bEM2uC555Z0aTv/dorYcI39lw==
+releaseDate: '2026-12-08T18:12:46.877Z'
